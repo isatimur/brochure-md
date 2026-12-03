@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/brochure-md/main/schema/brochure-md.schema.json",
+  "title": "Brochure",
+  "description": "A folded brochure: a cover, sections, a call to action, contact details and an address. Rendered to two print-ready landscape pages.",
+  "type": "object",
+  "required": ["name", "cover", "sections"],
+  "additionalProperties": false,
+  "$defs": {
+    "art": { "enum": ["waves", "hills", "arches", "facade", "rays", "bloom", "pebbles", "bunting", "none"], "description": "Built-in artwork. \"none\" leaves the picture out." },
+    "image": { "type": "string", "description": "A picture file next to the JSON file, such as \"images/room.jpg\". PNG, JPEG, GIF, WebP, AVIF or SVG, up to 3 MB. It wins over art." }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 60, "description": "The name of the business or event. It shows on the cover and the back." },
+    "format": { "enum": ["trifold", "bifold"], "default": "trifold", "description": "A tri-fold has six panels and a bi-fold has four." },
+    "fold": { "enum": ["letter", "roll"], "default": "letter", "description": "Tri-fold only. Letter: the folded-in panel is 2 mm narrower. Roll: each panel is 2 mm narrower than the one outside it." },
+    "paper": { "enum": ["a4", "letter"], "default": "a4", "description": "The sheet size. Landscape." },
+    "theme": { "enum": ["voyage", "calm", "studio", "festival", "grove"], "default": "voyage" },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Arabic, Hebrew, Persian and Urdu mirror both pages and set the text right to left."
+    },
+    "marks": { "type": "boolean", "default": false, "description": "Print small fold marks at the top and bottom edge of both pages." },
+    "cover": {
+      "type": "object",
+      "required": ["title"],
+      "additionalProperties": false,
+      "properties": {
+        "kicker": { "type": "string", "maxLength": 40 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "subtitle": { "type": "string", "maxLength": 160 },
+        "art": { "$ref": "#/$defs/art" },
+        "image": { "$ref": "#/$defs/image" }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "description": "One section per inside panel, in reading order. A tri-fold takes up to 4 and a bi-fold up to 2. A call to action, then an address, fill any panel left free.",
+      "items": {
+        "type": "object",
+        "required": ["title", "body"],
+        "additionalProperties": false,
+        "properties": {
+          "kicker": { "type": "string", "maxLength": 30 },
+          "title": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "body": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 700,
+            "description": "Rough notes. A blank line starts a paragraph. Lines that start with \"- \" form a list."
+          },
+          "art": { "$ref": "#/$defs/art" },
+          "image": { "$ref": "#/$defs/image" }
+        }
+      }
+    },
+    "cta": {
+      "type": "object",
+      "required": ["title"],
+      "additionalProperties": false,
+      "description": "The call to action.",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "text": { "type": "string", "maxLength": 200 },
+        "button": { "type": "string", "maxLength": 30, "description": "The words on the button, such as \"Reserve a room\". The button is a printed shape, not a link." },
+        "detail": { "type": "string", "maxLength": 80, "description": "A small line under the button, such as a web address or a code." }
+      }
+    },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Contact details for the back cover. Give at least one.",
+      "properties": {
+        "heading": { "type": "string", "maxLength": 40 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "email": { "type": "string", "maxLength": 80 },
+        "web": { "type": "string", "maxLength": 80 },
+        "hours": { "type": "string", "maxLength": 160, "description": "Opening hours. A line break starts a new line." }
+      }
+    },
+    "address": {
+      "type": "object",
+      "required": ["lines"],
+      "additionalProperties": false,
+      "description": "The address, drawn with a sketch map and a pin. The map is a picture, not a real map.",
+      "properties": {
+        "heading": { "type": "string", "maxLength": 40 },
+        "lines": { "type": "array", "minItems": 1, "maxItems": 4, "items": { "type": "string", "minLength": 1, "maxLength": 60 } },
+        "directions": { "type": "string", "maxLength": 200 }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>A hand-drawn building section: two floors, a pitched roof and a stair</title>
+  <rect width="400" height="300" fill="#f4f4f1"/>
+  <g fill="none" stroke="#0b0b0b" stroke-linecap="square">
+    <path d="M20 240H380" stroke-width="3"/>
+    <path d="M40 240V110M300 240V110" stroke-width="2.4"/>
+    <path d="M36 110L170 40L304 110" stroke-width="2.4"/>
+    <path d="M40 176H300" stroke-width="2.4"/>
+    <path d="M52 176v8h236v-8" stroke-width="1"/>
+    <path d="M200 176V240M200 176L238 240" stroke-width="1" opacity="0"/>
+    <path d="M70 240V204H110V240M70 204l40 36M110 204L70 240" stroke-width="1"/>
+    <path d="M130 120h50v34h-50zM130 137h50M155 120v34" stroke-width="1.4"/>
+    <path d="M232 120h50v34h-50zM257 120v34" stroke-width="1.4"/>
+    <path d="M150 240V206h60v34M180 206v34" stroke-width="1.4"/>
+    <path d="M232 240V206h52v34" stroke-width="1.4"/>
+    <path d="M300 176h60V110" stroke-width="2.4"/>
+    <path d="M300 110h60" stroke-width="2.4" stroke-dasharray="6 4"/>
+    <path d="M40 40V256M36 40h8M36 256h8" stroke-width=".8" transform="translate(-14 0)"/>
+    <path d="M40 270H300M40 266v8M300 266v8" stroke-width=".8"/>
+    <path d="M334 240V110M330 240h8M330 110h8" stroke-width=".8" transform="translate(48 0)"/>
+  </g>
+  <g stroke="#0b0b0b" stroke-width=".8" opacity=".55">
+    <path d="M20 246l-6 8M44 246l-6 8M68 246l-6 8M92 246l-6 8M116 246l-6 8M140 246l-6 8M164 246l-6 8M188 246l-6 8M212 246l-6 8M236 246l-6 8M260 246l-6 8M284 246l-6 8M308 246l-6 8M332 246l-6 8M356 246l-6 8"/>
+  </g>
+  <circle cx="340" cy="60" r="16" fill="#0b0b0b"/>
+  <g font-family="Menlo, monospace" font-size="9" fill="#0b0b0b">
+    <text x="150" y="286">SECTION A-A</text>
+  </g>
+</svg>

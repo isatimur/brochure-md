@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brochure · Turn a short JSON file into folded brochures that print and fold right.</title>
+<meta name="description" content="Turn a short JSON file into folded brochures that print and fold right. Tri-fold and bi-fold, A4 and US Letter, five themes. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/brochure-md/">
+<meta name="theme-color" content="#eef0f7">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brochure">
+<meta property="og:description" content="Turn a short JSON file into folded brochures that print and fold right.">
+<meta property="og:url" content="https://isatimur.github.io/brochure-md/">
+<meta property="og:image" content="https://isatimur.github.io/brochure-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Brochure: a tri-fold guesthouse brochure, outside and inside pages, with the words: Turn a short JSON file into folded brochures that print and fold right.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Instrument+Sans:wght@400;500;600&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="brochure-md home">brochure-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/brochure-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <span class="reg reg-a" aria-hidden="true"></span><span class="reg reg-b" aria-hidden="true"></span>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Open-source agent skill</p>
+        <h1>Turn a short JSON file into <em>folded brochures</em> that print and fold right.</h1>
+        <p class="lede">Tell your coding agent about your business. It writes a small JSON file and renders two print-ready pages: the outside and the inside. Print them back to back, fold, and you have a brochure.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="examples/gull-quay-guesthouse-voyage.html">Open a brochure</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/brochure-md render brochure.json</code></p>
+      </div>
+      <div class="spread">
+        <figure class="page-in">
+          <figcaption>Page 2 · inside</figcaption>
+          <img src="shots/voyage-inside.jpg" width="1574" height="1113" alt="The inside page of a guesthouse brochure: three panels with a picture, a heading and short text each, and a red call-to-action panel on the right">
+          <div class="folds" aria-hidden="true"><i></i><i></i></div>
+        </figure>
+        <figure class="page-out">
+          <figcaption>Page 1 · outside</figcaption>
+          <img src="shots/voyage-outside.jpg" width="1574" height="1113" alt="The outside page of the same brochure: the inside flap, the back cover with a sketch map and contact details, and the front cover with an arched picture of the sea">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <hr class="fold-rule">
+  <section class="band" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title">Made for the printer</h2>
+      <ul class="facts" style="margin-top:36px">
+        <li><b>Two pages, one sheet.</b><span>Outside and inside, imposed so the panels land behind each other. Flip on the short edge.</span></li>
+        <li><b>Folds that fit.</b><span>The folded-in panel is 2 mm narrower, so the brochure closes flat. Letter fold, roll fold or bi-fold.</span></li>
+        <li><b>A4 and US Letter.</b><span>Both landscape. The text shrinks a little before it ever runs out of room.</span></li>
+        <li><b>No dependencies.</b><span>One Node script. Text is escaped, and Arabic or Hebrew mirrors both pages.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <hr class="fold-rule">
+  <section id="how" class="band" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <p class="section-lede">Three steps. You do the first. Your agent does the rest.</p>
+      <ol class="steps">
+        <li>
+          <h3>Say what you need</h3>
+          <p>Describe the business, the offer and how to reach you. The agent asks for what is missing and never invents a fact.</p>
+          <p class="ask">“Make a tri-fold for our guesthouse. Six rooms, breakfast at eight, book by phone.”</p>
+        </li>
+        <li>
+          <h3>Pick a look and check the flat preview</h3>
+          <p>The agent shows three themes side by side. Then it opens a flat preview with the panels in reading order.</p>
+        </li>
+        <li>
+          <h3>Print and fold</h3>
+          <p>Print both pages double-sided, margins none, flip on the short edge. Fold the flap in first, then the cover over it.</p>
+        </li>
+      </ol>
+      <figure class="reading">
+        <img src="shots/reading.jpg" width="3539" height="1148" loading="lazy" alt="The flat screen preview of the guesthouse brochure: six panels in a row, front cover, inside flap, three inside panels and the back cover, each numbered">
+        <figcaption>The screen preview. Six panels in reading order, rendered by the engine from one JSON file.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="folds" class="band band-dark" aria-labelledby="folds-title">
+    <div class="wrap widths">
+      <div>
+        <h2 id="folds-title">Why the flap is narrower</h2>
+        <p class="section-lede">When a panel folds in, it needs a little room. Make every panel the same width and the edge of the flap pokes out, or the cover will not close. The engine takes the room from the folded-in panel.</p>
+      </div>
+      <div>
+        <div class="bars">
+          <div><p class="bar-label">Letter fold · A4 · inside page</p><div class="bar" role="img" aria-label="Three panels: 99.7, 99.7 and 97.7 millimetres"><b class="w1" style="flex:99.67">99.7 mm</b><b class="w2" style="flex:99.67">99.7 mm</b><b class="w3" style="flex:97.67">97.7 mm</b></div></div>
+          <div><p class="bar-label">Roll fold · A4 · inside page</p><div class="bar" role="img" aria-label="Three panels: 101, 99 and 97 millimetres"><b class="w1" style="flex:101">101 mm</b><b class="w2" style="flex:99">99 mm</b><b class="w3" style="flex:97">97 mm</b></div></div>
+          <div><p class="bar-label">Bi-fold · A4 · inside page</p><div class="bar" role="img" aria-label="Two panels of 148.5 millimetres"><b class="w1" style="flex:1">148.5 mm</b><b class="w2" style="flex:1">148.5 mm</b></div></div>
+        </div>
+        <p style="margin-top:26px"><strong>Optional fold marks</strong> print as small ticks at the top and bottom edge, so you can crease in the right place.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each theme has its own type, colour, shapes and layout. These are front covers, straight from the engine.</p>
+      <ul class="themes">
+        <li><figure>
+          <a href="examples/gull-quay-guesthouse-voyage.html"><img src="shots/voyage-cover.jpg" width="529" height="1113" loading="lazy" alt="Voyage theme cover: a fat didone title under an arched picture of the sea, on deep teal with gold rules"></a>
+          <figcaption><b>voyage</b>Vintage travel poster. Didone titles, sand paper, a vermilion stamp.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="examples/brindle-lane-dental-calm.html"><img src="shots/calm-cover.jpg" width="504" height="1144" loading="lazy" alt="Calm theme cover: a light serif title above a stack of soft stones, on pale mist with a peach accent"></a>
+          <figcaption><b>calm</b>Clinic calm. Light serif, soft shapes, teal and one peach accent.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="examples/tolland-studio-studio.html"><img src="shots/studio-cover.jpg" width="788" height="1113" loading="lazy" alt="Studio theme cover: a black and white elevation drawing of a building above a tight grotesk title"></a>
+          <figcaption><b>studio</b>Architecture mono. Grotesk titles, mono text, hairlines, black and white.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="examples/tuckermarsh-street-festival-festival.html"><img src="shots/festival-cover.jpg" width="529" height="1113" loading="lazy" alt="Festival theme cover: a pink, blue and yellow sunburst picture above a giant condensed blue title on yellow"></a>
+          <figcaption><b>festival</b>Bold colour. Condensed capitals, hard shadows, tilted stickers.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="examples/hollow-oak-retreat-grove.html"><img src="shots/grove-cover.jpg" width="497" height="1144" loading="lazy" alt="Grove theme cover: a large flower in an arched window above a soft italic title, on pale sage"></a>
+          <figcaption><b>grove</b>Wellness organic. Soft italic serif, arched windows, moss and fig.</figcaption>
+        </figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <hr class="fold-rule">
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Five example brochures</h2>
+      <p class="section-lede">Every business here is invented. Open one to see the flat preview and the two printed pages. Each example also renders in all five themes.</p>
+      <ul class="examples">
+        <li class="example">
+          <a class="ex-img" href="examples/gull-quay-guesthouse-voyage.html"><img src="shots/voyage-inside.jpg" width="1574" height="1113" loading="lazy" alt="Inside page of the guesthouse brochure in the voyage theme"></a>
+          <div>
+            <h3>Gull Quay Guesthouse</h3>
+            <ul class="badges"><li>Tri-fold</li><li>Letter fold</li><li>A4</li><li>Fold marks on</li></ul>
+            <p>A harbour bed and breakfast. Three sections, a booking panel, a sketch map and opening hours.</p>
+            <div class="links"><a href="examples/gull-quay-guesthouse-voyage.html">Open the brochure</a><a href="https://github.com/isatimur/brochure-md/blob/main/examples/gull-quay-guesthouse.json">See the JSON</a></div>
+          </div>
+        </li>
+        <li class="example">
+          <a class="ex-img" href="examples/brindle-lane-dental-calm.html"><img src="shots/calm-inside.jpg" width="1478" height="1144" loading="lazy" alt="Inside page of the dental clinic brochure in the calm theme"></a>
+          <div>
+            <h3>Brindle Lane Dental</h3>
+            <ul class="badges"><li>Tri-fold</li><li>Roll fold</li><li>US Letter</li></ul>
+            <p>A family clinic. Short, reassuring sections and a clear way to book.</p>
+            <div class="links"><a href="examples/brindle-lane-dental-calm.html">Open the brochure</a><a href="https://github.com/isatimur/brochure-md/blob/main/examples/brindle-lane-dental.json">See the JSON</a></div>
+          </div>
+        </li>
+        <li class="example">
+          <a class="ex-img" href="examples/tolland-studio-studio.html"><img src="shots/studio-inside.jpg" width="1574" height="1113" loading="lazy" alt="Inside page of the architecture studio bi-fold, with a hand-drawn building section"></a>
+          <div>
+            <h3>Tolland Studio</h3>
+            <ul class="badges"><li>Bi-fold</li><li>A4</li><li>Local SVG image</li></ul>
+            <p>A small architecture firm. A bi-fold with its own line drawing, loaded from a file next to the JSON.</p>
+            <div class="links"><a href="examples/tolland-studio-studio.html">Open the brochure</a><a href="https://github.com/isatimur/brochure-md/blob/main/examples/tolland-studio.json">See the JSON</a></div>
+          </div>
+        </li>
+        <li class="example">
+          <a class="ex-img" href="examples/tuckermarsh-street-festival-festival.html"><img src="shots/festival-inside.jpg" width="1574" height="1113" loading="lazy" alt="Inside page of the street festival brochure in the festival theme"></a>
+          <div>
+            <h3>Tuckermarsh Street Festival</h3>
+            <ul class="badges"><li>Tri-fold</li><li>Letter fold</li><li>A4</li></ul>
+            <p>A one-day community festival. Music, food, families, and a call for volunteers.</p>
+            <div class="links"><a href="examples/tuckermarsh-street-festival-festival.html">Open the brochure</a><a href="https://github.com/isatimur/brochure-md/blob/main/examples/tuckermarsh-street-festival.json">See the JSON</a></div>
+          </div>
+        </li>
+        <li class="example">
+          <a class="ex-img" href="examples/hollow-oak-retreat-grove.html"><img src="shots/grove-inside.jpg" width="1478" height="1144" loading="lazy" alt="Inside page of the yoga retreat brochure in the grove theme"></a>
+          <div>
+            <h3>Hollow Oak Retreat</h3>
+            <ul class="badges"><li>Tri-fold</li><li>Letter fold</li><li>US Letter</li></ul>
+            <p>A three-day yoga retreat in a wood. Arched pictures, leaf bullets and a quiet call to action.</p>
+            <div class="links"><a href="examples/hollow-oak-retreat-grove.html">Open the brochure</a><a href="https://github.com/isatimur/brochure-md/blob/main/examples/hollow-oak-retreat.json">See the JSON</a></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <hr class="fold-rule">
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/brochure-md
+/plugin install brochure-md@brochure-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/brochure-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/brochure-md render brochure.json --out brochure.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. PDF export works when Playwright is already on your machine.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">brochure-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/brochure-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

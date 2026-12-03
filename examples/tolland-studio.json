@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/brochure-md/main/schema/brochure-md.schema.json",
+  "name": "Tolland Studio",
+  "format": "bifold",
+  "paper": "a4",
+  "theme": "studio",
+  "lang": "en",
+  "cover": {
+    "kicker": "Architecture and interiors",
+    "title": "Rooms that hold the light",
+    "subtitle": "A small studio for houses, schools and workshops.",
+    "art": "facade"
+  },
+  "sections": [
+    {
+      "kicker": "Practice",
+      "title": "How we work",
+      "body": "We begin with a walk around the site and a long conversation. Drawings come second.\n\nEvery job has one architect from the first sketch to the last handrail.\n\n- Houses and extensions\n- Schools and community buildings\n- Workshops and studios",
+      "image": "images/section-drawing.svg"
+    },
+    {
+      "kicker": "Built",
+      "title": "Selected work",
+      "body": "- Fieldgate House, a timber extension\n- The Long Room, a village hall\n- Saltings School, a new library wing\n- Lantern Works, a joiner's workshop\n\nPlans and photographs are on request.",
+      "art": "arches"
+    }
+  ],
+  "contact": {
+    "heading": "Talk to us",
+    "phone": "07700 900552",
+    "email": "studio@tolland.example.com",
+    "web": "tolland.example.com",
+    "hours": "Studio open Monday to Thursday\n9:00 to 17:30"
+  },
+  "address": {
+    "heading": "The studio",
+    "lines": ["Unit 3, Tannery Yard", "Kellsby", "KB2 4XX"],
+    "directions": "Five minutes on foot from the railway station. Ring the bell at the green gate."
+  }
+}

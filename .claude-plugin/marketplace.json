@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "brochure-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn a short JSON file into folded brochures that print and fold right. Install via /plugin marketplace add isatimur/brochure-md or npx skills add isatimur/brochure-md.",
+  "plugins": [
+    {
+      "name": "brochure-md",
+      "source": "./",
+      "description": "brochure-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/brochure-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

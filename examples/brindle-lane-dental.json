@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/brochure-md/main/schema/brochure-md.schema.json",
+  "name": "Brindle Lane Dental",
+  "format": "trifold",
+  "fold": "roll",
+  "paper": "letter",
+  "theme": "calm",
+  "lang": "en",
+  "cover": {
+    "kicker": "Family dentistry",
+    "title": "A calm place to look after your teeth",
+    "subtitle": "Gentle check-ups, clear plans and time to ask questions.",
+    "art": "pebbles"
+  },
+  "sections": [
+    {
+      "kicker": "New patients",
+      "title": "Welcome",
+      "body": "You are welcome here, whatever shape your teeth are in. Your first visit is a long one. We look, we listen, and we explain before we touch anything.\n\nBring a list of your medicines and any questions you have."
+    },
+    {
+      "kicker": "Care",
+      "title": "What we offer",
+      "body": "- Check-ups and cleaning\n- Fillings and repairs\n- Crowns and bridges\n- Care for children from their first tooth\n- Advice on grinding and sore jaws"
+    },
+    {
+      "kicker": "Take your time",
+      "title": "If you feel nervous",
+      "body": "Many people feel uneasy in the chair. Tell us at the desk or when you book. We will go slowly, explain each step, and stop when you raise your hand.\n\nYou can bring someone with you."
+    }
+  ],
+  "cta": {
+    "title": "Book a check-up",
+    "text": "Call or send a message. We will find a time that suits you.",
+    "button": "Book a visit",
+    "detail": "brindlelane.example.com/book"
+  },
+  "contact": {
+    "heading": "Reach us",
+    "phone": "(212) 555-0142",
+    "email": "reception@brindlelane.example.com",
+    "web": "brindlelane.example.com",
+    "hours": "Monday to Friday 8:00 to 17:00\nSaturday 9:00 to 13:00"
+  },
+  "address": {
+    "heading": "Visit us",
+    "lines": ["22 Brindle Lane", "Harlow Mill", "00142"],
+    "directions": "Behind the library, with free parking at the back. The entrance has no steps."
+  }
+}

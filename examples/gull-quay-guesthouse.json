@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/brochure-md/main/schema/brochure-md.schema.json",
+  "name": "Gull Quay Guesthouse",
+  "format": "trifold",
+  "fold": "letter",
+  "paper": "a4",
+  "theme": "voyage",
+  "lang": "en",
+  "marks": true,
+  "cover": {
+    "kicker": "Bed and breakfast · Tarnmouth",
+    "title": "A room above the harbour",
+    "subtitle": "Six rooms, one long breakfast table, and the tide outside your window.",
+    "art": "waves"
+  },
+  "sections": [
+    {
+      "kicker": "Your stay",
+      "title": "Welcome aboard",
+      "body": "Gull Quay is a small guesthouse on the old harbour wall. Every window looks at the water or the garden.\n\nCheck in is after 3 pm. Check out is by 10:30. If your boat or train is early, we keep your bags safe.",
+      "art": "pebbles"
+    },
+    {
+      "kicker": "Six rooms",
+      "title": "Where you sleep",
+      "body": "- Two harbour rooms with a double bed and a window seat\n- Three garden rooms with a king bed and a bath\n- One attic room with two single beds and a skylight\n\nEvery room has a kettle, tea and a reading lamp."
+    },
+    {
+      "kicker": "8:00 to 10:00",
+      "title": "Breakfast on the quay",
+      "body": "We bake nothing ourselves. We buy bread from the bakery on Chandler Row and eggs from a farm up the valley.\n\n- A cooked breakfast, or fruit and yoghurt\n- Vegetarian and vegan plates on request\n- A packed lunch for the coast path"
+    }
+  ],
+  "cta": {
+    "title": "Book your room",
+    "text": "Tell us your dates and how many of you are coming. We will hold a room for two days while you decide.",
+    "button": "Reserve a room",
+    "detail": "gullquay.example.com/stay"
+  },
+  "contact": {
+    "heading": "Say hello",
+    "phone": "07700 900314",
+    "email": "hello@gullquay.example.com",
+    "web": "gullquay.example.com",
+    "hours": "Reception 8:00 to 20:00\nEvery day of the year"
+  },
+  "address": {
+    "heading": "Find us",
+    "lines": ["4 Chandler Row", "Tarnmouth", "TM1 0XX"],
+    "directions": "Two minutes from the ferry steps. Turn left at the lighthouse café. We are the blue door."
+  }
+}

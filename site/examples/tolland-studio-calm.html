@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tolland Studio · Rooms that hold the light</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&amp;family=Albert+Sans:wght@400;500;600&amp;display=swap">
+<style>
+@page{size:297mm 210mm;margin:0}
+:root{--sw:297mm;--sh:210mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d8de;color:#1c1c24;font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:32px 16px 72px}
+.ui-head{max-width:760px;margin:0 auto 28px;text-align:center}
+.ui-head h1{font-size:22px;line-height:1.2}
+.ui-head p{color:#555560;margin-top:8px}
+.ui-h{max-width:1180px;margin:44px auto 16px;font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#4d4d58;text-align:center}
+.reading{display:flex;flex-wrap:wrap;gap:26px 22px;justify-content:center;align-items:flex-start}
+.fig{display:flex;flex-direction:column;align-items:center;gap:10px}
+.fig figcaption{font:500 12px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:#4d4d58}
+.sheets{display:flex;flex-direction:column;align-items:center;gap:30px}
+.sheet{position:relative;flex:none;display:flex;direction:ltr;width:var(--sw);height:var(--sh);overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 40px rgba(0,0,0,.18)}
+.fold{position:absolute;top:0;bottom:0;width:0;pointer-events:none;z-index:5}
+.fold::before,.fold::after{content:"";position:absolute;left:-.13mm;width:.26mm;height:4mm;background:#111;box-shadow:0 0 0 .2mm #fff}
+.fold::before{top:0}.fold::after{bottom:0}
+.panel{position:relative;flex:none;height:100%;overflow:hidden;background:var(--bg,var(--paper));color:var(--fg,var(--ink));font-family:var(--f-body);line-height:1.45;overflow-wrap:break-word;box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 30px rgba(0,0,0,.14)}
+.fig .panel,.pv-panels .panel{height:var(--sh)}
+.sheet .panel{box-shadow:none}
+.pin{position:absolute;inset:0;overflow:hidden}
+.in{position:relative;min-height:100%;display:flex;flex-direction:column;padding:12mm 10mm;font-size:calc(9pt * var(--s,1))}
+.in>*{flex:none}
+.idx{display:none}
+.media{position:relative;overflow:hidden;flex:1 1 30mm;min-height:20mm}
+.media img,.media svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.media img{object-fit:cover}
+.kick{font-family:var(--f-label);font-size:.78em;letter-spacing:.16em;text-transform:uppercase}
+.body p+p,.body p+ul,.body ul+p,.body ul+ul{margin-top:.7em}
+.body ul{list-style:none}
+.body li{position:relative;padding-inline-start:1.2em}
+.body li+li{margin-top:.3em}
+.body li::before{content:"";position:absolute;inset-inline-start:0;top:.58em;width:.42em;height:.42em;border-radius:50%;background:var(--a1)}
+.ct{list-style:none}
+.ct li{display:flex;gap:.7em;align-items:flex-start}
+.ct li+li{margin-top:.55em}
+.ct .ic{flex:none;width:1.25em;height:1.25em;margin-top:.1em}
+.a-lines{font-style:normal;display:block}
+.a-lines span{display:block}
+.map{position:relative;overflow:hidden;aspect-ratio:10/7;max-height:110mm}
+.map svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.art .bg{fill:var(--art-bg,var(--paper))}
+.art .f1{fill:var(--a1)}.art .f2{fill:var(--a2)}.art .f3{fill:var(--a3)}.art .f4{fill:var(--a4)}.art .fp{fill:var(--paper)}
+.art .s1{fill:none;stroke:var(--a1)}.art .rg{fill:none;stroke:var(--a2)}
+.m-land{fill:var(--m-land,#ece9e1)}.m-water{fill:var(--m-water,#b9d4de)}.m-park{fill:var(--m-park,#cfdcc0)}
+.m-road{fill:none;stroke:var(--m-road,#fff);stroke-width:2.2;stroke-linecap:round}
+.m-main{fill:none;stroke:var(--m-main,#fff);stroke-width:4.2;stroke-linecap:round}
+.m-ring{fill:var(--m-pin,#d33);fill-opacity:.18}.m-pin{fill:var(--m-pin,#d33)}.m-dot{fill:var(--m-dot,#fff)}
+.m-north{fill:var(--m-pin,#d33)}.m-north-l{fill:none;stroke:var(--m-pin,#d33);stroke-width:1.1}
+.pv-set{display:flex;flex-wrap:wrap;gap:34px;justify-content:center;align-items:flex-start}
+.pv{display:flex;flex-direction:column;align-items:center;gap:12px}
+.pv-panels{display:flex;flex-direction:column;gap:14px;zoom:.62}
+.pv figcaption{font:600 14px/1.3 system-ui,sans-serif}
+.pv figcaption span{font-weight:400;color:#555560}
+@media print{
+  html,body{width:var(--sw);margin:0;padding:0;background:none}
+  .ui-head,.ui-h,.reading,.pv-set{display:none!important}
+  .sheets{display:block;zoom:1!important}
+  .sheet{break-after:page;break-inside:avoid;box-shadow:none;margin:0}
+  .sheet:last-child{break-after:auto}
+}
+
+.theme-calm{--mist:#f4f8f7;--ink:#17312f;--slate:#53706d;--teal:#237a74;--deep:#1d5f5b;--aqua:#cfe8e4;--aqua2:#e5f2ef;--peach:#f4b595;--coral:#e0775a;
+  --paper:var(--mist);--a1:var(--teal);--a2:#74b5ae;--a3:var(--peach);--a4:var(--aqua);--art-bg:var(--aqua2);
+  --f-title:"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --f-body:"Albert Sans","Avenir Next","Segoe UI",system-ui,"Noto Sans Arabic","Noto Sans JP",sans-serif;
+  --f-label:"Albert Sans","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --m-land:#edf3f1;--m-water:#bddbd7;--m-park:#cfe4c8;--m-road:#fff;--m-main:#fff;--m-pin:var(--coral)}
+.theme-calm .kick{font-weight:600;letter-spacing:.14em;color:var(--slate)}
+.theme-calm .k-cover{--bg:var(--mist);--fg:var(--ink)}
+.theme-calm .k-cover .in{padding:14mm 11mm 12mm}
+.theme-calm .cv-name{order:0;display:flex;align-items:center;gap:2.5mm;font-family:var(--f-label);font-weight:600;font-size:.82em;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.theme-calm .cv-name::before{content:"";width:3.2mm;height:3.2mm;border-radius:50%;background:var(--peach);box-shadow:2.4mm 0 0 -.4mm var(--teal)}
+.theme-calm .cv-name::after{content:"";width:2.4mm}
+.theme-calm .cv-text{order:1;margin-top:13mm}
+.theme-calm .cv-kick{color:var(--teal);margin-bottom:4mm}
+.theme-calm .cv-title{font-family:var(--f-title);font-weight:300;font-size:3.5em;line-height:1.02;letter-spacing:-.012em}
+.theme-calm .cv-sub{margin-top:5mm;font-size:1.12em;line-height:1.5;color:var(--slate);max-width:72mm}
+.theme-calm .cv-media{order:2;flex:1 1 60mm;margin-top:10mm;border-radius:12mm 12mm 12mm 40mm}
+.theme-calm .k-section{--bg:#fcfefd;--fg:var(--ink)}
+.theme-calm .k-section .in{padding:12mm 11mm 12mm}
+.theme-calm .s-media{flex:1 1 40mm;max-height:140mm;border-radius:7mm;margin-bottom:8mm}
+.theme-calm .s-head{display:flex;align-items:center;gap:3mm}
+.theme-calm .s-num{display:inline-block;padding:.35em .95em;border-radius:99mm;background:var(--aqua);color:var(--deep);font-family:var(--f-label);font-weight:600;font-size:.82em;letter-spacing:.06em}
+.theme-calm .s-title{margin-top:4.5mm;font-family:var(--f-title);font-weight:400;font-size:2.1em;line-height:1.06;letter-spacing:-.01em}
+.theme-calm .s-text .body{margin-top:4mm;font-size:1.06em;line-height:1.62;color:#2c4a47}
+.theme-calm .body li{padding-inline-start:1.5em}
+.theme-calm .body li::before{top:.5em;width:.62em;height:.62em;background:var(--aqua);box-shadow:inset 0 0 0 .13em var(--teal)}
+.theme-calm .k-cta{--bg:var(--deep);--fg:#fff;--paper:var(--deep);--art-bg:#2a746f;--a1:#3f948d;--a2:#74b5ae;--a3:var(--peach);--a4:var(--aqua)}
+.theme-calm .k-cta .in{padding:12mm 11mm 12mm}
+.theme-calm .c-media{flex:1 1 50mm;max-height:80mm;border-radius:40mm 40mm 8mm 8mm;margin-bottom:9mm}
+.theme-calm .c-title{font-family:var(--f-title);font-weight:300;font-size:2.5em;line-height:1.04;letter-spacing:-.01em}
+.theme-calm .c-text{margin-top:4mm;font-size:1.06em;line-height:1.6;color:#d6ebe8}
+.theme-calm .c-btn{margin-top:7mm}
+.theme-calm .c-btn span{display:inline-block;padding:3.4mm 8mm;border-radius:99mm;background:var(--peach);color:#3a1d10;font-weight:600;font-size:1.02em}
+.theme-calm .c-detail{margin-top:5mm;font-size:.88em;letter-spacing:.04em;color:#b9dcd8}
+.theme-calm .k-address{--bg:var(--aqua2);--fg:var(--ink)}
+.theme-calm .k-address .in{padding:12mm 11mm 12mm}
+.theme-calm .a-title{font-family:var(--f-title);font-weight:400;font-size:2.1em;line-height:1.06;margin-bottom:6mm}
+.theme-calm .k-address .map{aspect-ratio:1/1;border-radius:8mm;margin-bottom:7mm}
+.theme-calm .a-lines{font-family:var(--f-title);font-size:1.5em;line-height:1.25;font-weight:400}
+.theme-calm .a-dir{margin-top:4mm;line-height:1.6;color:var(--slate);font-size:1.02em}
+.theme-calm .k-back{--bg:var(--aqua);--fg:var(--ink);--paper:var(--aqua);--art-bg:#e5f2ef;--a1:#7fbab3;--a2:#3f948d;--a3:var(--peach);--a4:var(--teal)}
+.theme-calm .k-back .in{padding:12mm 11mm 12mm}
+.theme-calm .b-media{flex:1 1 50mm;max-height:78mm;border-radius:40mm 40mm 8mm 8mm;margin-bottom:9mm}
+.theme-calm .b-top{margin-bottom:8mm}
+.theme-calm .blk+.blk{margin-top:6mm}
+.theme-calm .blk-cta{background:var(--deep);color:#fff;border-radius:6mm;padding:6mm}
+.theme-calm .blk-cta .c-title{font-size:1.75em}
+.theme-calm .blk-cta .c-text{margin-top:2mm;font-size:.98em;line-height:1.5}
+.theme-calm .blk-cta .c-btn{margin-top:4mm}
+.theme-calm .blk-cta .c-btn span{padding:2.4mm 6mm;font-size:.94em}
+.theme-calm .blk-cta .c-detail{margin-top:3mm;font-size:.8em}
+.theme-calm .blk-address .map{border-radius:5mm;aspect-ratio:auto;height:50mm}
+.theme-calm .blk-address .a-lines{margin-top:3mm;font-size:1.25em;line-height:1.25}
+.theme-calm .blk-address .a-dir{margin-top:2mm;font-size:.94em}
+.theme-calm .b-contact{margin-top:auto}
+.theme-calm .b-h{font-family:var(--f-title);font-weight:400;font-size:1.9em;line-height:1.05;margin-bottom:4mm}
+.theme-calm .ct li{align-items:center;font-size:1.05em}
+.theme-calm .ct li+li{margin-top:2.6mm}
+.theme-calm .ct .ic{box-sizing:content-box;width:1.15em;height:1.15em;padding:.55em;border-radius:50%;background:#fff;color:var(--teal);margin-top:0}
+.theme-calm .b-name{margin-top:9mm;font-family:var(--f-label);font-weight:600;font-size:.78em;letter-spacing:.16em;text-transform:uppercase;color:var(--deep)}
+
+</style>
+</head>
+<body>
+<header class="ui-head"><h1 dir="auto">Tolland Studio</h1><p>A4 · bi-fold · Calm. Print both pages on one sheet: set margins to None, scale to 100%, and print double-sided, flipping on the short edge. Fold it once, with the cover outside.</p></header>
+<div class="bro theme-calm">
+<h2 class="ui-h">Reading order</h2>
+<section class="reading" aria-label="Panels in reading order">
+<figure class="fig"><div class="panel k-cover" data-key="front" data-n="1" data-of="4" dir="ltr" style="width:148.500mm"><div class="pin"><div class="in"><span class="idx" aria-hidden="true">01 / 04</span><div class="media cv-media"><svg class="art" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect class="bg" width="100" height="100"/><rect class="f1" x="22" y="16" width="56" height="67.2"/><rect class="fp" fill-opacity="0.91" x="23.7" y="17.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.96" x="34.9" y="17.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.88" x="46.1" y="17.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.85" x="57.3" y="17.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.84" x="68.5" y="17.8" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="23.7" y="27.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.83" x="34.9" y="27.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.82" x="46.1" y="27.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.91" x="57.3" y="27.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.84" x="68.5" y="27.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.94" x="23.7" y="37" width="7.8" height="6"/><rect class="fp" fill-opacity="0.83" x="34.9" y="37" width="7.8" height="6"/><rect class="fp" fill-opacity="0.88" x="46.1" y="37" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="57.3" y="37" width="7.8" height="6"/><rect class="fp" fill-opacity="0.92" x="68.5" y="37" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="23.7" y="46.6" width="7.8" height="6"/><rect class="fp" fill-opacity="0.92" x="34.9" y="46.6" width="7.8" height="6"/><rect class="fp" fill-opacity="0.94" x="46.1" y="46.6" width="7.8" height="6"/><rect class="fp" fill-opacity="0.87" x="57.3" y="46.6" width="7.8" height="6"/><rect class="fp" fill-opacity="0.87" x="68.5" y="46.6" width="7.8" height="6"/><rect class="fp" fill-opacity="0.82" x="23.7" y="56.2" width="7.8" height="6"/><rect class="fp" fill-opacity="0.83" x="34.9" y="56.2" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="46.1" y="56.2" width="7.8" height="6"/><rect class="fp" fill-opacity="0.93" x="57.3" y="56.2" width="7.8" height="6"/><rect class="fp" fill-opacity="0.84" x="68.5" y="56.2" width="7.8" height="6"/><rect class="fp" fill-opacity="0.88" x="23.7" y="65.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.82" x="34.9" y="65.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.87" x="46.1" y="65.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.83" x="57.3" y="65.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.84" x="68.5" y="65.8" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="23.7" y="75.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.91" x="34.9" y="75.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.87" x="46.1" y="75.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.86" x="57.3" y="75.4" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="68.5" y="75.4" width="7.8" height="6"/><rect class="f2" x="14" y="34.2" width="72" height="2.2"/><path class="s1" stroke-width=".5" d="M10 16V83.2M7 16h6M7 83.2h6M22 88v6M78 88v6M22 91h56"/><path class="s1" stroke-width="1.1" d="M4 83.2H96"/><path class="s1" stroke-width=".5" d="M6 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M17 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M28 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M39 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M50 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M61 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M72 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M83 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M94 84.2l-4 5"/></svg></div>
+<div class="cv-text"><p class="kick cv-kick" dir="auto">Architecture and interiors</p><h1 class="cv-title" dir="auto">Rooms that hold the light</h1><p class="cv-sub" dir="auto">A small studio for houses, schools and workshops.</p></div>
+<p class="cv-name" dir="auto">Tolland Studio</p></div></div></div><figcaption>1 · Front cover</figcaption></figure>
+<figure class="fig"><div class="panel k-section" data-key="p1" data-n="2" data-of="4" data-sec="1" dir="ltr" style="width:148.500mm"><div class="pin"><div class="in"><span class="idx" aria-hidden="true">02 / 04</span><div class="media s-media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHRpdGxlPkEgaGFuZC1kcmF3biBidWlsZGluZyBzZWN0aW9uOiB0d28gZmxvb3JzLCBhIHBpdGNoZWQgcm9vZiBhbmQgYSBzdGFpcjwvdGl0bGU+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNmNGY0ZjEiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwYjBiMGIiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiPgogICAgPHBhdGggZD0iTTIwIDI0MEgzODAiIHN0cm9rZS13aWR0aD0iMyIvPgogICAgPHBhdGggZD0iTTQwIDI0MFYxMTBNMzAwIDI0MFYxMTAiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgICA8cGF0aCBkPSJNMzYgMTEwTDE3MCA0MEwzMDQgMTEwIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogICAgPHBhdGggZD0iTTQwIDE3NkgzMDAiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgICA8cGF0aCBkPSJNNTIgMTc2djhoMjM2di04IiBzdHJva2Utd2lkdGg9IjEiLz4KICAgIDxwYXRoIGQ9Ik0yMDAgMTc2VjI0ME0yMDAgMTc2TDIzOCAyNDAiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMCIvPgogICAgPHBhdGggZD0iTTcwIDI0MFYyMDRIMTEwVjI0ME03MCAyMDRsNDAgMzZNMTEwIDIwNEw3MCAyNDAiIHN0cm9rZS13aWR0aD0iMSIvPgogICAgPHBhdGggZD0iTTEzMCAxMjBoNTB2MzRoLTUwek0xMzAgMTM3aDUwTTE1NSAxMjB2MzQiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8cGF0aCBkPSJNMjMyIDEyMGg1MHYzNGgtNTB6TTI1NyAxMjB2MzQiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8cGF0aCBkPSJNMTUwIDI0MFYyMDZoNjB2MzRNMTgwIDIwNnYzNCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxwYXRoIGQ9Ik0yMzIgMjQwVjIwNmg1MnYzNCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxwYXRoIGQ9Ik0zMDAgMTc2aDYwVjExMCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDxwYXRoIGQ9Ik0zMDAgMTEwaDYwIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+CiAgICA8cGF0aCBkPSJNNDAgNDBWMjU2TTM2IDQwaDhNMzYgMjU2aDgiIHN0cm9rZS13aWR0aD0iLjgiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0xNCAwKSIvPgogICAgPHBhdGggZD0iTTQwIDI3MEgzMDBNNDAgMjY2djhNMzAwIDI2NnY4IiBzdHJva2Utd2lkdGg9Ii44Ii8+CiAgICA8cGF0aCBkPSJNMzM0IDI0MFYxMTBNMzMwIDI0MGg4TTMzMCAxMTBoOCIgc3Ryb2tlLXdpZHRoPSIuOCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDggMCkiLz4KICA8L2c+CiAgPGcgc3Ryb2tlPSIjMGIwYjBiIiBzdHJva2Utd2lkdGg9Ii44IiBvcGFjaXR5PSIuNTUiPgogICAgPHBhdGggZD0iTTIwIDI0NmwtNiA4TTQ0IDI0NmwtNiA4TTY4IDI0NmwtNiA4TTkyIDI0NmwtNiA4TTExNiAyNDZsLTYgOE0xNDAgMjQ2bC02IDhNMTY0IDI0NmwtNiA4TTE4OCAyNDZsLTYgOE0yMTIgMjQ2bC02IDhNMjM2IDI0NmwtNiA4TTI2MCAyNDZsLTYgOE0yODQgMjQ2bC02IDhNMzA4IDI0NmwtNiA4TTMzMiAyNDZsLTYgOE0zNTYgMjQ2bC02IDgiLz4KICA8L2c+CiAgPGNpcmNsZSBjeD0iMzQwIiBjeT0iNjAiIHI9IjE2IiBmaWxsPSIjMGIwYjBiIi8+CiAgPGcgZm9udC1mYW1pbHk9Ik1lbmxvLCBtb25vc3BhY2UiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzBiMGIwYiI+CiAgICA8dGV4dCB4PSIxNTAiIHk9IjI4NiI+U0VDVElPTiBBLUE8L3RleHQ+CiAgPC9nPgo8L3N2Zz4K" alt=""></div>
+<div class="s-text"><div class="s-head"><span class="s-num">01</span><span class="kick s-kick" dir="auto">Practice</span></div>
+<h2 class="s-title" dir="auto">How we work</h2>
+<div class="body"><p dir="auto">We begin with a walk around the site and a long conversation. Drawings come second.</p>
+<p dir="auto">Every job has one architect from the first sketch to the last handrail.</p>
+<ul><li dir="auto">Houses and extensions</li><li dir="auto">Schools and community buildings</li><li dir="auto">Workshops and studios</li></ul></div></div></div></div></div><figcaption>2 · Inside left</figcaption></figure>
+<figure class="fig"><div class="panel k-section" data-key="p2" data-n="3" data-of="4" data-sec="2" dir="ltr" style="width:148.500mm"><div class="pin"><div class="in"><span class="idx" aria-hidden="true">03 / 04</span><div class="media s-media"><svg class="art" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect class="bg" width="100" height="100"/><path class="f2" d="M8 104V50A42 42 0 0 1 92 50V104Z"/><path class="f3" d="M14.4 104V50A35.6 35.6 0 0 1 85.6 50V104Z"/><path class="f4" d="M20.8 104V50A29.2 29.2 0 0 1 79.2 50V104Z"/><path class="f1" d="M27.2 104V50A22.8 22.8 0 0 1 72.8 50V104Z"/><path class="f2" d="M33.6 104V50A16.4 16.4 0 0 1 66.4 50V104Z"/><path class="f1" d="M40 104V50A10 10 0 0 1 60 50V104Z"/><circle class="fp" cx="50.53" cy="82.42" r="3.26"/></svg></div>
+<div class="s-text"><div class="s-head"><span class="s-num">02</span><span class="kick s-kick" dir="auto">Built</span></div>
+<h2 class="s-title" dir="auto">Selected work</h2>
+<div class="body"><ul><li dir="auto">Fieldgate House, a timber extension</li><li dir="auto">The Long Room, a village hall</li><li dir="auto">Saltings School, a new library wing</li><li dir="auto">Lantern Works, a joiner&#39;s workshop</li></ul>
+<p dir="auto">Plans and photographs are on request.</p></div></div></div></div></div><figcaption>3 · Inside right</figcaption></figure>
+<figure class="fig"><div class="panel k-back" data-key="back" data-n="4" data-of="4" dir="ltr" style="width:148.500mm"><div class="pin"><div class="in"><span class="idx" aria-hidden="true">04 / 04</span><div class="b-top"><div class="blk blk-address"><h2 class="a-title" dir="auto">The studio</h2><div class="map"><svg class="art map-art" viewBox="0 0 100 70" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect class="m-land" width="100" height="70"/><path class="m-water" d="M-4 42.9C20 67.74 44 24.9 62 48.9S92 64.9 106 36.9V51.9C92 74.9 66 62.9 60 60.9S18 62.9 -4 54.9Z"/><rect class="m-park" x="18.22" y="48.08" width="24.9" height="17.42" rx="3"/><rect class="m-park" x="75.27" y="5.97" width="18.26" height="10.47" rx="3"/><path class="m-road" d="M-4 4.84L104 3.68M-4 18.76L104 17.36M-4 29.39L104 31.15M-4 41.69L104 38.14M-4 54.22L104 54.26M-4 68.02L104 64.28M7.22 -4L9.15 74M19.39 -4L20.7 74M36.5 -4L39.28 74M49.38 -4L46.24 74M66.28 -4L61.85 74M77.08 -4L74.54 74M94.26 -4L93.68 74"/><path class="m-main" d="M-4 43.07C30 30.25 60 44.78 104 35.47"/><circle class="m-ring" cx="56.69" cy="38.4" r="9"/><path class="m-pin" d="M56.69 44.4C47.69 35.4 51.69 26.4 56.69 26.4S65.69 35.4 56.69 44.4Z"/><circle class="m-dot" cx="56.69" cy="33.4" r="2.2"/><path class="m-north" d="M93 13l-3.4 9h6.8z"/><path class="m-north-l" d="M93 25v6"/></svg></div>
+<address class="a-lines"><span dir="auto">Unit 3, Tannery Yard</span><span dir="auto">Kellsby</span><span dir="auto">KB2 4XX</span></address><p class="a-dir" dir="auto">Five minutes on foot from the railway station. Ring the bell at the green gate.</p></div></div><div class="b-contact"><h2 class="b-h" dir="auto">Talk to us</h2><ul class="ct"><li class="ct-phone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span dir="auto">07700 900552</span></li><li class="ct-email"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span dir="auto">studio@tolland.example.com</span></li><li class="ct-web"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span dir="auto">tolland.example.com</span></li><li class="ct-hours"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span dir="auto">Studio open Monday to Thursday<br>9:00 to 17:30</span></li></ul></div><p class="b-name" dir="auto">Tolland Studio</p></div></div></div><figcaption>4 · Back cover</figcaption></figure>
+</section>
+<h2 class="ui-h">The two printed pages</h2>
+<div class="sheets">
+<section class="sheet" data-side="outside" aria-label="Outside page" style="--sw:297mm;--sh:210mm"><div class="panel k-back" data-key="back" data-n="4" data-of="4" dir="ltr" style="width:148.500mm"><div class="pin"><div class="in"><span class="idx" aria-hidden="true">04 / 04</span><div class="b-top"><div class="blk blk-address"><h2 class="a-title" dir="auto">The studio</h2><div class="map"><svg class="art map-art" viewBox="0 0 100 70" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect class="m-land" width="100" height="70"/><path class="m-water" d="M-4 42.9C20 67.74 44 24.9 62 48.9S92 64.9 106 36.9V51.9C92 74.9 66 62.9 60 60.9S18 62.9 -4 54.9Z"/><rect class="m-park" x="18.22" y="48.08" width="24.9" height="17.42" rx="3"/><rect class="m-park" x="75.27" y="5.97" width="18.26" height="10.47" rx="3"/><path class="m-road" d="M-4 4.84L104 3.68M-4 18.76L104 17.36M-4 29.39L104 31.15M-4 41.69L104 38.14M-4 54.22L104 54.26M-4 68.02L104 64.28M7.22 -4L9.15 74M19.39 -4L20.7 74M36.5 -4L39.28 74M49.38 -4L46.24 74M66.28 -4L61.85 74M77.08 -4L74.54 74M94.26 -4L93.68 74"/><path class="m-main" d="M-4 43.07C30 30.25 60 44.78 104 35.47"/><circle class="m-ring" cx="56.69" cy="38.4" r="9"/><path class="m-pin" d="M56.69 44.4C47.69 35.4 51.69 26.4 56.69 26.4S65.69 35.4 56.69 44.4Z"/><circle class="m-dot" cx="56.69" cy="33.4" r="2.2"/><path class="m-north" d="M93 13l-3.4 9h6.8z"/><path class="m-north-l" d="M93 25v6"/></svg></div>
+<address class="a-lines"><span dir="auto">Unit 3, Tannery Yard</span><span dir="auto">Kellsby</span><span dir="auto">KB2 4XX</span></address><p class="a-dir" dir="auto">Five minutes on foot from the railway station. Ring the bell at the green gate.</p></div></div><div class="b-contact"><h2 class="b-h" dir="auto">Talk to us</h2><ul class="ct"><li class="ct-phone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span dir="auto">07700 900552</span></li><li class="ct-email"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span dir="auto">studio@tolland.example.com</span></li><li class="ct-web"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span dir="auto">tolland.example.com</span></li><li class="ct-hours"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span dir="auto">Studio open Monday to Thursday<br>9:00 to 17:30</span></li></ul></div><p class="b-name" dir="auto">Tolland Studio</p></div></div></div><div class="panel k-cover" data-key="front" data-n="1" data-of="4" dir="ltr" style="width:148.500mm"><div class="pin"><div class="in"><span class="idx" aria-hidden="true">01 / 04</span><div class="media cv-media"><svg class="art" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect class="bg" width="100" height="100"/><rect class="f1" x="22" y="16" width="56" height="67.2"/><rect class="fp" fill-opacity="0.91" x="23.7" y="17.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.96" x="34.9" y="17.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.88" x="46.1" y="17.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.85" x="57.3" y="17.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.84" x="68.5" y="17.8" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="23.7" y="27.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.83" x="34.9" y="27.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.82" x="46.1" y="27.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.91" x="57.3" y="27.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.84" x="68.5" y="27.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.94" x="23.7" y="37" width="7.8" height="6"/><rect class="fp" fill-opacity="0.83" x="34.9" y="37" width="7.8" height="6"/><rect class="fp" fill-opacity="0.88" x="46.1" y="37" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="57.3" y="37" width="7.8" height="6"/><rect class="fp" fill-opacity="0.92" x="68.5" y="37" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="23.7" y="46.6" width="7.8" height="6"/><rect class="fp" fill-opacity="0.92" x="34.9" y="46.6" width="7.8" height="6"/><rect class="fp" fill-opacity="0.94" x="46.1" y="46.6" width="7.8" height="6"/><rect class="fp" fill-opacity="0.87" x="57.3" y="46.6" width="7.8" height="6"/><rect class="fp" fill-opacity="0.87" x="68.5" y="46.6" width="7.8" height="6"/><rect class="fp" fill-opacity="0.82" x="23.7" y="56.2" width="7.8" height="6"/><rect class="fp" fill-opacity="0.83" x="34.9" y="56.2" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="46.1" y="56.2" width="7.8" height="6"/><rect class="fp" fill-opacity="0.93" x="57.3" y="56.2" width="7.8" height="6"/><rect class="fp" fill-opacity="0.84" x="68.5" y="56.2" width="7.8" height="6"/><rect class="fp" fill-opacity="0.88" x="23.7" y="65.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.82" x="34.9" y="65.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.87" x="46.1" y="65.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.83" x="57.3" y="65.8" width="7.8" height="6"/><rect class="fp" fill-opacity="0.84" x="68.5" y="65.8" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="23.7" y="75.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.91" x="34.9" y="75.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.87" x="46.1" y="75.4" width="7.8" height="6"/><rect class="fp" fill-opacity="0.86" x="57.3" y="75.4" width="7.8" height="6"/><rect class="f3" fill-opacity="1" x="68.5" y="75.4" width="7.8" height="6"/><rect class="f2" x="14" y="34.2" width="72" height="2.2"/><path class="s1" stroke-width=".5" d="M10 16V83.2M7 16h6M7 83.2h6M22 88v6M78 88v6M22 91h56"/><path class="s1" stroke-width="1.1" d="M4 83.2H96"/><path class="s1" stroke-width=".5" d="M6 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M17 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M28 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M39 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M50 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M61 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M72 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M83 84.2l-4 5"/><path class="s1" stroke-width=".5" d="M94 84.2l-4 5"/></svg></div>
+<div class="cv-text"><p class="kick cv-kick" dir="auto">Architecture and interiors</p><h1 class="cv-title" dir="auto">Rooms that hold the light</h1><p class="cv-sub" dir="auto">A small studio for houses, schools and workshops.</p></div>
+<p class="cv-name" dir="auto">Tolland Studio</p></div></div></div></section>
+<section class="sheet" data-side="inside" aria-label="Inside page" style="--sw:297mm;--sh:210mm"><div class="panel k-section" data-key="p1" data-n="2" data-of="4" data-sec="1" dir="ltr" style="width:148.500mm"><div class="pin"><div class="in"><span class="idx" aria-hidden="true">02 / 04</span><div class="media s-media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHRpdGxlPkEgaGFuZC1kcmF3biBidWlsZGluZyBzZWN0aW9uOiB0d28gZmxvb3JzLCBhIHBpdGNoZWQgcm9vZiBhbmQgYSBzdGFpcjwvdGl0bGU+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNmNGY0ZjEiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwYjBiMGIiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiPgogICAgPHBhdGggZD0iTTIwIDI0MEgzODAiIHN0cm9rZS13aWR0aD0iMyIvPgogICAgPHBhdGggZD0iTTQwIDI0MFYxMTBNMzAwIDI0MFYxMTAiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgICA8cGF0aCBkPSJNMzYgMTEwTDE3MCA0MEwzMDQgMTEwIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogICAgPHBhdGggZD0iTTQwIDE3NkgzMDAiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgICA8cGF0aCBkPSJNNTIgMTc2djhoMjM2di04IiBzdHJva2Utd2lkdGg9IjEiLz4KICAgIDxwYXRoIGQ9Ik0yMDAgMTc2VjI0ME0yMDAgMTc2TDIzOCAyNDAiIHN0cm9rZS13aWR0aD0iMSIgb3BhY2l0eT0iMCIvPgogICAgPHBhdGggZD0iTTcwIDI0MFYyMDRIMTEwVjI0ME03MCAyMDRsNDAgMzZNMTEwIDIwNEw3MCAyNDAiIHN0cm9rZS13aWR0aD0iMSIvPgogICAgPHBhdGggZD0iTTEzMCAxMjBoNTB2MzRoLTUwek0xMzAgMTM3aDUwTTE1NSAxMjB2MzQiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8cGF0aCBkPSJNMjMyIDEyMGg1MHYzNGgtNTB6TTI1NyAxMjB2MzQiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8cGF0aCBkPSJNMTUwIDI0MFYyMDZoNjB2MzRNMTgwIDIwNnYzNCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxwYXRoIGQ9Ik0yMzIgMjQwVjIwNmg1MnYzNCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxwYXRoIGQ9Ik0zMDAgMTc2aDYwVjExMCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICAgIDxwYXRoIGQ9Ik0zMDAgMTEwaDYwIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+CiAgICA8cGF0aCBkPSJNNDAgNDBWMjU2TTM2IDQwaDhNMzYgMjU2aDgiIHN0cm9rZS13aWR0aD0iLjgiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0xNCAwKSIvPgogICAgPHBhdGggZD0iTTQwIDI3MEgzMDBNNDAgMjY2djhNMzAwIDI2NnY4IiBzdHJva2Utd2lkdGg9Ii44Ii8+CiAgICA8cGF0aCBkPSJNMzM0IDI0MFYxMTBNMzMwIDI0MGg4TTMzMCAxMTBoOCIgc3Ryb2tlLXdpZHRoPSIuOCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDggMCkiLz4KICA8L2c+CiAgPGcgc3Ryb2tlPSIjMGIwYjBiIiBzdHJva2Utd2lkdGg9Ii44IiBvcGFjaXR5PSIuNTUiPgogICAgPHBhdGggZD0iTTIwIDI0NmwtNiA4TTQ0IDI0NmwtNiA4TTY4IDI0NmwtNiA4TTkyIDI0NmwtNiA4TTExNiAyNDZsLTYgOE0xNDAgMjQ2bC02IDhNMTY0IDI0NmwtNiA4TTE4OCAyNDZsLTYgOE0yMTIgMjQ2bC02IDhNMjM2IDI0NmwtNiA4TTI2MCAyNDZsLTYgOE0yODQgMjQ2bC02IDhNMzA4IDI0NmwtNiA4TTMzMiAyNDZsLTYgOE0zNTYgMjQ2bC02IDgiLz4KICA8L2c+CiAgPGNpcmNsZSBjeD0iMzQwIiBjeT0iNjAiIHI9IjE2IiBmaWxsPSIjMGIwYjBiIi8+CiAgPGcgZm9udC1mYW1pbHk9Ik1lbmxvLCBtb25vc3BhY2UiIGZvbnQtc2l6ZT0iOSIgZmlsbD0iIzBiMGIwYiI+CiAgICA8dGV4dCB4PSIxNTAiIHk9IjI4NiI+U0VDVElPTiBBLUE8L3RleHQ+CiAgPC9nPgo8L3N2Zz4K" alt=""></div>
+<div class="s-text"><div class="s-head"><span class="s-num">01</span><span class="kick s-kick" dir="auto">Practice</span></div>
+<h2 class="s-title" dir="auto">How we work</h2>
+<div class="body"><p dir="auto">We begin with a walk around the site and a long conversation. Drawings come second.</p>
+<p dir="auto">Every job has one architect from the first sketch to the last handrail.</p>
+<ul><li dir="auto">Houses and extensions</li><li dir="auto">Schools and community buildings</li><li dir="auto">Workshops and studios</li></ul></div></div></div></div></div><div class="panel k-section" data-key="p2" data-n="3" data-of="4" data-sec="2" dir="ltr" style="width:148.500mm"><div class="pin"><div class="in"><span class="idx" aria-hidden="true">03 / 04</span><div class="media s-media"><svg class="art" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect class="bg" width="100" height="100"/><path class="f2" d="M8 104V50A42 42 0 0 1 92 50V104Z"/><path class="f3" d="M14.4 104V50A35.6 35.6 0 0 1 85.6 50V104Z"/><path class="f4" d="M20.8 104V50A29.2 29.2 0 0 1 79.2 50V104Z"/><path class="f1" d="M27.2 104V50A22.8 22.8 0 0 1 72.8 50V104Z"/><path class="f2" d="M33.6 104V50A16.4 16.4 0 0 1 66.4 50V104Z"/><path class="f1" d="M40 104V50A10 10 0 0 1 60 50V104Z"/><circle class="fp" cx="50.53" cy="82.42" r="3.26"/></svg></div>
+<div class="s-text"><div class="s-head"><span class="s-num">02</span><span class="kick s-kick" dir="auto">Built</span></div>
+<h2 class="s-title" dir="auto">Selected work</h2>
+<div class="body"><ul><li dir="auto">Fieldgate House, a timber extension</li><li dir="auto">The Long Room, a village hall</li><li dir="auto">Saltings School, a new library wing</li><li dir="auto">Lantern Works, a joiner&#39;s workshop</li></ul>
+<p dir="auto">Plans and photographs are on request.</p></div></div></div></div></div></section>
+</div>
+</div>
+<script>(function(){function zoomOff(){document.querySelectorAll('.sheets,.reading').forEach(function(e){e.style.zoom='1'})}
+function fit(){var bad=0,min=1;document.querySelectorAll('.panel').forEach(function(p){var pin=p.querySelector('.pin'),inn=p.querySelector('.in');if(!pin||!inn||!pin.clientHeight)return;var s=1;p.style.setProperty('--s','1');while(inn.offsetHeight>pin.clientHeight+1&&s>0.7){s=Math.round((s-0.02)*100)/100;p.style.setProperty('--s',String(s));}p.setAttribute('data-scale',String(s));if(s<min)min=s;if(inn.offsetHeight>pin.clientHeight+1)bad++;});var h=document.documentElement;h.setAttribute('data-min',String(min));h.setAttribute('data-fit',bad?'overflow':'ok');}
+function zoom(){var w=Math.max(280,innerWidth-32);zoomOff();document.querySelectorAll('.sheets,.reading').forEach(function(el){var t=el.classList.contains('sheets')?el.querySelector('.sheet').offsetWidth:Math.max.apply(null,[].map.call(el.querySelectorAll('.panel'),function(x){return x.offsetWidth}));el.style.zoom=String(Math.min(1,w/t));});}
+function go(){zoomOff();fit();zoom();}
+go();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);addEventListener('load',go);addEventListener('resize',zoom);addEventListener('beforeprint',function(){zoomOff();fit();});})();</script>
+</body>
+</html>

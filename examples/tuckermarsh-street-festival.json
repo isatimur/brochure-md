@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/brochure-md/main/schema/brochure-md.schema.json",
+  "name": "Tuckermarsh Street Festival",
+  "format": "trifold",
+  "paper": "a4",
+  "theme": "festival",
+  "lang": "en",
+  "cover": {
+    "kicker": "Saturday 18 July · Free",
+    "title": "Close the road. Open the party.",
+    "subtitle": "One day of music, food and noise on Mill Street.",
+    "art": "rays"
+  },
+  "sections": [
+    {
+      "kicker": "Three stages",
+      "title": "Music",
+      "body": "- 11:00 Brass band on the green\n- 14:00 Open mic, any age\n- 17:00 Ceilidh in the square\n- 20:00 Lantern parade and the closing band",
+      "art": "arches"
+    },
+    {
+      "kicker": "Street food",
+      "title": "Eat and drink",
+      "body": "Local cooks and market stalls line Mill Street from noon. Bring a bag and an appetite.\n\n- Veggie and vegan stalls on every corner\n- Free water refills at the fountain\n- A cake stall for the primary school",
+      "art": "bloom"
+    },
+    {
+      "kicker": "All day",
+      "title": "For families",
+      "body": "A quiet tent for tired ears, a chalk wall for the little ones, and a lost-child desk by the fountain.\n\n- Face painting from 12:00\n- Pram parking by the church gate\n- Toilets and baby-changing in the library",
+      "art": "pebbles"
+    }
+  ],
+  "cta": {
+    "title": "Join in",
+    "text": "Want to run a stall, play a set or hand out water? We need friendly people all day.",
+    "button": "Sign up to help",
+    "detail": "tuckermarsh.example.com/help"
+  },
+  "contact": {
+    "heading": "Ask us anything",
+    "phone": "07700 900871",
+    "email": "hello@tuckermarsh.example.com",
+    "web": "tuckermarsh.example.com",
+    "hours": "Info tent open 10:00 to 22:00"
+  },
+  "address": {
+    "heading": "Where",
+    "lines": ["Mill Street", "Tuckermarsh"],
+    "directions": "Mill Street closes to cars at 9:00. Park at the cricket ground and walk down. Buses stop at the church."
+  }
+}

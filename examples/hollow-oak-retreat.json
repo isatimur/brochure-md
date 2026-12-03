@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/brochure-md/main/schema/brochure-md.schema.json",
+  "name": "Hollow Oak Retreat",
+  "format": "trifold",
+  "fold": "letter",
+  "paper": "letter",
+  "theme": "grove",
+  "lang": "en",
+  "cover": {
+    "kicker": "Three days of slow yoga",
+    "title": "Rest, stretch and breathe",
+    "subtitle": "A small retreat in an oak wood, with no screens and a lot of tea.",
+    "art": "bloom"
+  },
+  "sections": [
+    {
+      "kicker": "Friday to Sunday",
+      "title": "The days",
+      "body": "We rise with the light and move gently. Mornings are for yoga. Afternoons are free for walking, napping or sitting by the stream.\n\nEvenings end with a long meal and a quiet hour by the fire.",
+      "art": "hills"
+    },
+    {
+      "kicker": "Pack light",
+      "title": "What you need",
+      "body": "- A yoga mat (we lend spares)\n- Warm layers and walking shoes\n- A water bottle and a notebook\n- Nothing that has a screen",
+      "art": "pebbles"
+    },
+    {
+      "kicker": "Simple and warm",
+      "title": "Rooms and meals",
+      "body": "You sleep in a shared cabin with two or four beds, or in a private yurt. Every meal is vegetarian and cooked on site.\n\nTell us about allergies when you ask for dates.",
+      "art": "waves"
+    }
+  ],
+  "cta": {
+    "title": "Save your place",
+    "text": "The retreat is small, so we keep the group small. Write to us and we will send the dates.",
+    "button": "Ask for dates",
+    "detail": "hollowoak.example.com/dates"
+  },
+  "contact": {
+    "heading": "Write to us",
+    "phone": "07700 900228",
+    "email": "stay@hollowoak.example.com",
+    "web": "hollowoak.example.com",
+    "hours": "We reply within two days"
+  },
+  "address": {
+    "heading": "Getting here",
+    "lines": ["Hollow Oak Lane", "Ashwell Wood", "AW3 7XX"],
+    "directions": "Take the train to Ashwell. We meet every guest at the station at 16:00 on Friday."
+  }
+}
