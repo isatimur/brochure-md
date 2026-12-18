@@ -106,3 +106,11 @@ Tell the user the output path, the theme, the paper and fold, and any warnings. 
 - **Fonts look plain offline.** Themes load Google Fonts. Without a network they fall back to local fonts. `--no-webfonts` skips the link on purpose.
 - **A blank third page prints.** Set margins to "None" and scale to 100%.
 - **The folds do not line up.** Print double-sided and flip on the short edge, not the long edge.
+
+## Related skills
+
+When the job grows past brochure-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/brochure-md.
+
+- `onepager-md`, when one page is enough: `/plugin install onepager-md@artifacts`
+- `map-md`, when the brochure needs an illustrated map: `/plugin install map-md@artifacts`
+- `listing-md`, when the brochure is for a property: `/plugin install listing-md@artifacts`
